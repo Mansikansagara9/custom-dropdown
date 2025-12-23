@@ -1,6 +1,6 @@
 {
-  "name": "greet-greet",
-  "version": "2.0.11",
+  "name": "dropmate-rn",
+  "version": "1.0.1",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -12,21 +12,19 @@
   ],
   "author": "Mansi Kansagara (https://github.com/Mansikansagara)",
   "license": "ISC",
-  "description": "",
-  "files": [
-    "index.js",
-    "README.md",
-    "dropdown.js"
-  ],
+  "description": "A flexible and customizable multi-select dropdown component for React Native",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Mansikansagara/greet-greet.git"
+    "url": "https://github.com/Mansikansagara/dropdown.git"
   },
   "contributors": [
     {
       "name": "Kaushik Vaghasiya",
-      "email": "kaushik.corenettechindia@gmail.com",
-      "url": "https://github.com/Kaushikcorenet"
+      "email": "kaushikvaghasiya134@gmail.com",
+      "url": "https://github.com/kaushik134"
     }
-  ]
+  ],
+  "dependencies": {
+    "dropmate-rn": "^1.0.1"
+  }
 }
